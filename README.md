@@ -12,8 +12,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Ignorant for everything but STFW&RTFM
-
-Prefer 简体中文(Chinese mainland) & Français（France）, can not use English well
-
+Ignorant for everything but STFW&RTFM<br/>
+Prefer 简体中文(Chinese mainland) & Français（France）, can not use English well<br/>
 👆My first Markdown document
