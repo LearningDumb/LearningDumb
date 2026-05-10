@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **LearningDumb/LearningDumb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Ignorant for everything but STFW&RTFM
+
+Prefer 简体中文(Chinese mainland) & Français（France）, can not use English well
+
+👆My first Markdown document
